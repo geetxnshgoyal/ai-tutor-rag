@@ -2,6 +2,8 @@
 
 Upload a chapter PDF and ask questions about it. Each answer is written **only from the chapter**, cites its pages, and shows **at most one** matching diagram inline. Questions that aren't covered by the chapter are refused, and the LLM isn't called for them.
 
+**[Watch the demo video (3:52)](https://drive.google.com/file/d/1b0bvbM3Jq4PJmiVpqZWBVYC5eUNbvyPp/view)**
+
 Everything runs locally and for free: **FastAPI + PyMuPDF + NumPy + Ollama** (`llama3.2:3b` for answers, `nomic-embed-text` for embeddings).
 
 ---
