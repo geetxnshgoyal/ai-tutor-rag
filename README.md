@@ -217,4 +217,4 @@ The 2 remaining image "misses" are judgement calls I chose **not** to tune away,
 - **Formulas extract poorly.** ν = 1/T comes out as `= 1 v T`.
 - **English only.** The embedding model and the prompt are English.
 - **Wording sensitivity.** "Which part of a **sitar** vibrates?" is refused because the chapter never mentions a sitar (the word appears only in the diagram). This is correct grounding, but it can surprise users.
-- **Performance.** CPU-only; the first answer after startup takes 20–40 s while the model loads, and then about 4–8 s each.
+- **Performance.** Measured on an Apple M4 laptop (Ollama uses its GPU through Metal); CPU-only machines will be slower. The first answer after startup takes 20–40 s while the model loads, and then about 4–8 s each.
